@@ -6,6 +6,7 @@ public class arrays_7 {
          Scanner sc=  new Scanner(System.in);
          //Rows and columns input
 
+
     }
 
     
